@@ -5,12 +5,15 @@ import Gerenciamento_Produto.ex2.Models.ProdutoModel;
 import Gerenciamento_Produto.ex2.Repository.ProdutoRepository;
 import jakarta.persistence.Entity;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.security.core.userdetails.UserDetails;
+import org.springframework.security.core.userdetails.UserDetailsService;
+import org.springframework.security.core.userdetails.UsernameNotFoundException;
 import org.springframework.stereotype.Service;
 
 import java.util.List;
 
 @Service
-public class ProdutoService {
+public class ProdutoService implements UserDetailsService {
 
     @Autowired
     private ProdutoRepository produtoRepository;
@@ -35,4 +38,8 @@ public class ProdutoService {
         produtoRepository.deleteById(id);
     }
 
+    @Override
+    public UserDetails loadUserByUsername(String username) throws UsernameNotFoundException {
+        return null;
+    }
 }

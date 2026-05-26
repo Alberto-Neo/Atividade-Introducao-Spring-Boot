@@ -1,5 +1,6 @@
 package Gerenciamento_Produto.ex2.Models;
 
+import Gerenciamento_Produto.ex2.Enum.Role;
 import jakarta.persistence.*;
 
 import java.math.BigDecimal;
@@ -21,6 +22,10 @@ public class ProdutoModel {
 
     @Column (name = "c_estoque")
     private Integer estoque;
+
+
+    private Role login;
+    private String password;
 
 
     public long getId() {
