@@ -20,7 +20,6 @@ public class SecurityFilter {
                     authorizeHttpRequests(auth ->
                         auth.requestMatchers(HttpMethod.GET, "/produtos").permitAll()
                            .requestMatchers(HttpMethod.POST,"/produtos").permitAll()
-                           .requestMatchers(HttpMethod.DELETE, "/produtos/**").permitAll()
                            .requestMatchers(HttpMethod.GET,"/produtos/**").permitAll().anyRequest().authenticated())
                            .build();
 

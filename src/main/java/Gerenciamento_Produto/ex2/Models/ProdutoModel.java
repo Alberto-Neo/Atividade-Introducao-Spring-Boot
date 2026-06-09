@@ -5,13 +5,13 @@ import jakarta.persistence.*;
 
 import java.math.BigDecimal;
 
-@Entity(name = "produto")
-@Table(name = "tb_produto")
+@Entity(name = "produto") // define q essa classe sera a entidade
+@Table(name = "tb_produto") // sera o nome da tabela no banco
 
 public class ProdutoModel {
 
-    @Id
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    @Id // a variavel abaixo sera definida como um ID para o banco
+    @GeneratedValue(strategy = GenerationType.IDENTITY) // gera um valor para esse ID
     private long id;
 
     @Column(name = "c_produto")
